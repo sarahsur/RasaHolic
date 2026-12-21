@@ -1,0 +1,50 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "transaksi",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "pembeli_ref",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "basket",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "p_userRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "p_toko",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "transaksi",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "pembeli_ref",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "waktu_pesan",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ]
+}
